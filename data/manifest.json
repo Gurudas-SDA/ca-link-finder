@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-29T23:12:10.188936+00:00",
+  "generated": "2026-11-30T11:16:12.580677+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "653ab376e2",
-      "sha256": "88c0c4c065a42cbba9e2318b3fd52f5968241bf22a13049e3476b5bbf06a690c",
-      "size": 5067402,
-      "raw": 48717824
+      "hash": "7c64faf2e5",
+      "sha256": "b749d41e62a893fffc3af75b4afa38feb8652677eb52958066deb195bb09ae0c",
+      "size": 5070819,
+      "raw": 48721920
     },
     "extras": {
       "path": "data/ppp_lecture_extras.json.br",
@@ -82,10 +82,10 @@
       "lang": "en",
       "path": "packs/prem-en-0005.pack",
       "enc": "br",
-      "hash": "7cf0fac6d3",
-      "sha256": "68dd7d4d0a35ac3fee5ee83ea1e9b8cdf5340c26770822f49ff8a61e62afbb9b",
-      "size": 6218170,
-      "count": 493
+      "hash": "872ce63034",
+      "sha256": "9c20d89c4245da1ca65e671041b9bfc56602adb179051cef7856ab0f4365464e",
+      "size": 6237796,
+      "count": 494
     },
     {
       "id": "prem-lv-0000",
@@ -148,10 +148,10 @@
       "lang": "lv",
       "path": "packs/prem-lv-0005.pack",
       "enc": "br",
-      "hash": "0a92fe0ecc",
-      "sha256": "ad63a8e27fdf19ddc822996d2fccea4ada51f088512cdd1af8c9ee41c802de80",
-      "size": 6883182,
-      "count": 495
+      "hash": "c5d39aa13b",
+      "sha256": "8034783c2a31b13de8a16740c909a7744436923577b64e663b57fa4e99126a17",
+      "size": 6904609,
+      "count": 496
     },
     {
       "id": "prem-ru-0000",
@@ -214,15 +214,15 @@
       "lang": "ru",
       "path": "packs/prem-ru-0005.pack",
       "enc": "br",
-      "hash": "fe9ffbea96",
-      "sha256": "ca1f0b8aa98a3e66a727185bf4d0123f2b5c511829d4dcb16a458a697e342ac7",
-      "size": 7883143,
-      "count": 495
+      "hash": "585b7725aa",
+      "sha256": "24e0932261ed04a64596ed7839b738dc12e479924a7a68ac81ba863ca85c0142",
+      "size": 7908333,
+      "count": 496
     }
   ],
   "totals": {
-    "bytes": 227459216,
-    "files": 12979
+    "bytes": 227528876,
+    "files": 12982
   },
   "sentenceShards": [
     {
@@ -443,7 +443,7 @@
     }
   ],
   "catalog": {
-    "lectures": 7699,
+    "lectures": 7700,
     "sources": {
       "@AnandaGopal108": 5,
       "@ChaitanyaAcademy": 2264,
@@ -469,7 +469,7 @@
       "@vedukeliult4107": 2,
       "@vrndavanavilasinidasi3937": 237,
       "Guru das": 1,
-      "Guru_das": 649,
+      "Guru_das": 650,
       "Private_mp3": 21,
       "Private_mp3_Bihari": 1445,
       "Telegram": 849,
