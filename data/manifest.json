@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-01T11:33:57.546043+00:00",
+  "generated": "2026-12-01T12:13:23.832851+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "e7dbe7926c",
-      "sha256": "847b5d5be3964728e7c47efaf5b5f3b387664f2f23b03f31223f06a2a256a47d",
-      "size": 5066782,
+      "hash": "019f0184d5",
+      "sha256": "0d9534c934949337b98837b7e17e800cf973a485f8d27afa55f3e403421030af",
+      "size": 5069502,
       "raw": 48730112
     },
     "extras": {
@@ -82,10 +82,10 @@
       "lang": "en",
       "path": "packs/prem-en-0005.pack",
       "enc": "br",
-      "hash": "52b09b614e",
-      "sha256": "c27d52a5b5d82d1b6fad599515b05d61fc264295f471dcc1aa9dd6d755beaeb5",
-      "size": 6252067,
-      "count": 495
+      "hash": "66877948f9",
+      "sha256": "a5c590cbcbe2350aa4bbb6b46ce4a3fcd50eb846729a3da973175a639048f822",
+      "size": 6275832,
+      "count": 496
     },
     {
       "id": "prem-lv-0000",
@@ -148,10 +148,10 @@
       "lang": "lv",
       "path": "packs/prem-lv-0005.pack",
       "enc": "br",
-      "hash": "e083c69bc3",
-      "sha256": "82dafd49bc34dd7a3b0805708e92902aac3c26f1f40c876791e3cc08e4962cd6",
-      "size": 6920207,
-      "count": 497
+      "hash": "45fd32d4b4",
+      "sha256": "4be99738a1ece4bafcc6c12c2f9e43184b31b845a78722ee64e6c9a47ffd041f",
+      "size": 6945999,
+      "count": 498
     },
     {
       "id": "prem-ru-0000",
@@ -214,15 +214,15 @@
       "lang": "ru",
       "path": "packs/prem-ru-0005.pack",
       "enc": "br",
-      "hash": "507e9fbc98",
-      "sha256": "0789be6d1350d125ec8bb125688c846bae421175c3d3ed514a724666016d2a2b",
-      "size": 7926245,
-      "count": 497
+      "hash": "244973fcb7",
+      "sha256": "7706db48398a6ba466fbd4d4522bc46dce8c89621d8d39dfc75d69bca07c826a",
+      "size": 7956920,
+      "count": 498
     }
   ],
   "totals": {
-    "bytes": 227572620,
-    "files": 12985
+    "bytes": 227655572,
+    "files": 12988
   },
   "sentenceShards": [
     {
