@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-02T23:57:34.481617+00:00",
+  "generated": "2026-12-03T08:58:30.317992+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "e76501b164",
-      "sha256": "c4bc84dfe4af84598bd06470faa78b00c832df85da1e06b5850211c1e0b1b895",
-      "size": 5073276,
-      "raw": 48758784
+      "hash": "f083a4dc10",
+      "sha256": "216c38d7f74de20df70246a0b4f7216410b2b5ef08dc20f31425bc207e26b68c",
+      "size": 5073333,
+      "raw": 48775168
     },
     "extras": {
       "path": "data/ppp_lecture_extras.json.br",
@@ -221,7 +221,7 @@
     }
   ],
   "totals": {
-    "bytes": 227838652,
+    "bytes": 227838709,
     "files": 12997
   },
   "sentenceShards": [
@@ -443,10 +443,10 @@
     }
   ],
   "catalog": {
-    "lectures": 7705,
+    "lectures": 7726,
     "sources": {
       "@AnandaGopal108": 5,
-      "@ChaitanyaAcademy": 2264,
+      "@ChaitanyaAcademy": 2284,
       "@DasMadhavananda": 1,
       "@Freedomspiral1111": 1,
       "@Freedomspiral1112": 1,
@@ -469,7 +469,7 @@
       "@vedukeliult4107": 2,
       "@vrndavanavilasinidasi3937": 237,
       "Guru das": 1,
-      "Guru_das": 655,
+      "Guru_das": 656,
       "Private_mp3": 21,
       "Private_mp3_Bihari": 1445,
       "Telegram": 849,
