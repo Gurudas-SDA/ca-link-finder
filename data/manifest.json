@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-03T11:47:22.383604+00:00",
+  "generated": "2026-12-03T16:56:53.079219+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "20ddabc25e",
-      "sha256": "130c3a8522df6e14b9512304421f1a286119801225b8a516b3f07fa723bd2000",
-      "size": 5075001,
+      "hash": "a724381280",
+      "sha256": "a50e0b9d53360b8b157ba027999f407db3a5180739fc26b20cb6965ad7754474",
+      "size": 5073335,
       "raw": 48775168
     },
     "extras": {
@@ -221,7 +221,7 @@
     }
   ],
   "totals": {
-    "bytes": 227840377,
+    "bytes": 227838711,
     "files": 12997
   },
   "sentenceShards": [
@@ -443,7 +443,7 @@
     }
   ],
   "catalog": {
-    "lectures": 7726,
+    "lectures": 7727,
     "sources": {
       "@AnandaGopal108": 5,
       "@ChaitanyaAcademy": 2284,
@@ -469,7 +469,7 @@
       "@vedukeliult4107": 2,
       "@vrndavanavilasinidasi3937": 237,
       "Guru das": 1,
-      "Guru_das": 656,
+      "Guru_das": 657,
       "Private_mp3": 21,
       "Private_mp3_Bihari": 1445,
       "Telegram": 849,
