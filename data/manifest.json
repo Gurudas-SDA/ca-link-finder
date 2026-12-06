@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-03T16:56:53.079219+00:00",
+  "generated": "2026-12-06T11:57:09.754394+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "a724381280",
-      "sha256": "a50e0b9d53360b8b157ba027999f407db3a5180739fc26b20cb6965ad7754474",
-      "size": 5073335,
-      "raw": 48775168
+      "hash": "b193a17b3b",
+      "sha256": "204f94cd0ecaaa84fbab17a7bfad55984a41abc9e2208d52de8d8c520b66613b",
+      "size": 5087224,
+      "raw": 48939008
     },
     "extras": {
       "path": "data/ppp_lecture_extras.json.br",
       "enc": "br",
-      "hash": "4112e33a51",
-      "sha256": "b41096518b18bd594dfcc4f70af975cc3482503e047ef57a2d8d7f792f1fdec3",
-      "size": 6325878,
-      "raw": 36259093
+      "hash": "02a92e47e1",
+      "sha256": "7fcc61992aa4bd72c384ae4c72f7b07a63210bc904912a8a8c690d8b12463255",
+      "size": 6354229,
+      "raw": 36281085
     }
   },
   "packs": [
@@ -60,10 +60,10 @@
       "lang": "en",
       "path": "packs/prem-en-0003.pack",
       "enc": "br",
-      "hash": "baaf106459",
-      "sha256": "b5988ecbf65d60adc1eeade73d22932539fc18a2861182aae1ccedef72ff159b",
-      "size": 8506142,
-      "count": 473
+      "hash": "83ae57d0ac",
+      "sha256": "18928a5d55bb3eb52e45c61ebd299b0829ccd0e7e28924f89fbfeb3fed3fd20d",
+      "size": 8603343,
+      "count": 476
     },
     {
       "id": "prem-en-0004",
@@ -82,10 +82,10 @@
       "lang": "en",
       "path": "packs/prem-en-0005.pack",
       "enc": "br",
-      "hash": "038a1fe1b7",
-      "sha256": "5201535ad0d9b25c3b3b4e0e3d159eca10d99936086eba8154828eb346c8c1c0",
-      "size": 6329129,
-      "count": 499
+      "hash": "fe124855ac",
+      "sha256": "ef3078bb615b7c36dd4d251566d073d8dc1e60b1cd52ef94400978023d75845e",
+      "size": 6391527,
+      "count": 503
     },
     {
       "id": "prem-lv-0000",
@@ -126,10 +126,10 @@
       "lang": "lv",
       "path": "packs/prem-lv-0003.pack",
       "enc": "br",
-      "hash": "b769981fd8",
-      "sha256": "c66dae3a72da4d3b68597af053852f94a3ec42c0ad21b0b889eaf5f7736f10f7",
-      "size": 9761957,
-      "count": 492
+      "hash": "54fe0549b5",
+      "sha256": "38c2d69b3f512b22ef41516fa1ec4f7bfa78139e9e3ff5ac5c98b388ab059589",
+      "size": 9867943,
+      "count": 495
     },
     {
       "id": "prem-lv-0004",
@@ -148,10 +148,10 @@
       "lang": "lv",
       "path": "packs/prem-lv-0005.pack",
       "enc": "br",
-      "hash": "583d993463",
-      "sha256": "f05c1d37555f808939005f0e903dcd2e5b58a1243676ab8ad2150f85c298c87b",
-      "size": 7004066,
-      "count": 501
+      "hash": "7a81b2cbd5",
+      "sha256": "4643ba851b818806ac73436d319aa25094f1928aa52332be39d5aa74319e9cf4",
+      "size": 7069896,
+      "count": 505
     },
     {
       "id": "prem-ru-0000",
@@ -192,10 +192,10 @@
       "lang": "ru",
       "path": "packs/prem-ru-0003.pack",
       "enc": "br",
-      "hash": "c0250a3e75",
-      "sha256": "7b4fa623c2c99504055d8ece793ddb7de40452509a9aeab7752fddccf8b8540a",
-      "size": 11124445,
-      "count": 492
+      "hash": "082bb677db",
+      "sha256": "0b515ef68facc1e19568ebf6ca0d7f082545876ade2d22b3f1270039b979bb69",
+      "size": 11245834,
+      "count": 495
     },
     {
       "id": "prem-ru-0004",
@@ -214,15 +214,15 @@
       "lang": "ru",
       "path": "packs/prem-ru-0005.pack",
       "enc": "br",
-      "hash": "86916f7953",
-      "sha256": "2a925dcf3cb14c40ffd76b0b71adb2bf29e0bd8498c5fdaadfae3e605d7133d6",
-      "size": 8024862,
-      "count": 501
+      "hash": "798fed0e4f",
+      "sha256": "6abcac9490506e6b786225c2867f18104ae2c96c8a5bf69718ff5ed7f389ec7a",
+      "size": 8102052,
+      "count": 505
     }
   ],
   "totals": {
-    "bytes": 227838711,
-    "files": 12997
+    "bytes": 228410945,
+    "files": 13018
   },
   "sentenceShards": [
     {
@@ -443,10 +443,10 @@
     }
   ],
   "catalog": {
-    "lectures": 7727,
+    "lectures": 7729,
     "sources": {
       "@AnandaGopal108": 5,
-      "@ChaitanyaAcademy": 2284,
+      "@ChaitanyaAcademy": 2281,
       "@DasMadhavananda": 1,
       "@Freedomspiral1111": 1,
       "@Freedomspiral1112": 1,
@@ -469,7 +469,7 @@
       "@vedukeliult4107": 2,
       "@vrndavanavilasinidasi3937": 237,
       "Guru das": 1,
-      "Guru_das": 657,
+      "Guru_das": 659,
       "Private_mp3": 21,
       "Private_mp3_Bihari": 1445,
       "Telegram": 849,
