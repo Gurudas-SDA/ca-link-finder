@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-06T17:03:03.765565+00:00",
+  "generated": "2026-12-06T23:14:33.258531+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "3847dd5166",
-      "sha256": "f4818d9a87df3e6ecb4bb5acea484e9aeb101ef39954e1e97dd49851b4762730",
-      "size": 5095367,
-      "raw": 49020928
+      "hash": "0db9666348",
+      "sha256": "b7689a183c563ae351ef990d89e15f0bd06e4afe90ab54fc58078d8ce8ee7573",
+      "size": 5103401,
+      "raw": 49057792
     },
     "extras": {
       "path": "data/ppp_lecture_extras.json.br",
       "enc": "br",
-      "hash": "02a92e47e1",
-      "sha256": "7fcc61992aa4bd72c384ae4c72f7b07a63210bc904912a8a8c690d8b12463255",
-      "size": 6354229,
-      "raw": 36281085
+      "hash": "d948360469",
+      "sha256": "9d1008461a19e355042f344b3bc44d2a2f60106499bf534d14581a3198639380",
+      "size": 6355462,
+      "raw": 36288750
     }
   },
   "packs": [
@@ -221,7 +221,7 @@
     }
   ],
   "totals": {
-    "bytes": 228724941,
+    "bytes": 228734208,
     "files": 13045
   },
   "sentenceShards": [
