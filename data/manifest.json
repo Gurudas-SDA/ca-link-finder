@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-11T23:13:49.037206+00:00",
+  "generated": "2026-12-12T11:15:31.976091+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "937c131d5b",
-      "sha256": "69b2aed883ea0a87b24c84529de62bb1f08821c6bc0c4f185cc4f223b298ff76",
-      "size": 5108251,
+      "hash": "d9e3d6461b",
+      "sha256": "9974fa66e53b66923b07709ac4b1568b3f9015f030557258e3d614bdf91e8fa2",
+      "size": 5109258,
       "raw": 49168384
     },
     "extras": {
@@ -82,10 +82,10 @@
       "lang": "en",
       "path": "packs/prem-en-0005.pack",
       "enc": "br",
-      "hash": "08d4a3129f",
-      "sha256": "c6da8aa3c15ee37cd6e3a9509f769bf459a637abc6d9400e097b94eae4d1079f",
-      "size": 6584758,
-      "count": 518
+      "hash": "9cfc41dd14",
+      "sha256": "c7b98a8a8cb3606f649f5d9a502b03a655debe1a9cd87a6524c56a640e3cfb7e",
+      "size": 6604638,
+      "count": 519
     },
     {
       "id": "prem-lv-0000",
@@ -148,10 +148,10 @@
       "lang": "lv",
       "path": "packs/prem-lv-0005.pack",
       "enc": "br",
-      "hash": "0be50f7ce0",
-      "sha256": "2b8c3b00f361c6d0e84702ed222abd6a6819e7e5521f879563df121fff2c9b5e",
-      "size": 7281897,
-      "count": 520
+      "hash": "27c86b40fb",
+      "sha256": "370ef34dd1e92c58df322d624238dd9ebf4edbb5e57273a974a29901a44493e3",
+      "size": 7303579,
+      "count": 521
     },
     {
       "id": "prem-ru-0000",
@@ -214,10 +214,10 @@
       "lang": "ru",
       "path": "packs/prem-ru-0005.pack",
       "enc": "br",
-      "hash": "355e0fc9ab",
-      "sha256": "43d463d8713165d9527b21e4e0799e25b6e5367cc7f966b8fa2ad60ba352430c",
-      "size": 8347928,
-      "count": 520
+      "hash": "7860f1364d",
+      "sha256": "aa3f13c6853f3fa165bdadf055332dab56b5a87014f09bddaffa99882d9e985e",
+      "size": 8372519,
+      "count": 521
     },
     {
       "id": "raw-en-0020",
@@ -232,8 +232,8 @@
     }
   ],
   "totals": {
-    "bytes": 229213526,
-    "files": 13073
+    "bytes": 229280686,
+    "files": 13076
   },
   "sentenceShards": [
     {
