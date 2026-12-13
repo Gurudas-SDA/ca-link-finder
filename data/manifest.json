@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-12T23:11:42.576435+00:00",
+  "generated": "2026-12-13T23:14:04.658858+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "1e23806f85",
-      "sha256": "eec9145b028461d4f616dd3187da63119029661ee9f0a9548a3aebb83cff93cd",
-      "size": 5109478,
+      "hash": "5d3729aed5",
+      "sha256": "dfce23ef2bb5f04e2338d68d8495126a55e5cc379c6566262c8a51c2850f0653",
+      "size": 5110956,
       "raw": 49176576
     },
     "extras": {
@@ -232,7 +232,7 @@
     }
   ],
   "totals": {
-    "bytes": 229280906,
+    "bytes": 229282384,
     "files": 13076
   },
   "sentenceShards": [
