@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-22T23:57:51.894660+00:00",
+  "generated": "2026-12-23T11:49:40.722652+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "4a013c202c",
-      "sha256": "80a549fdbefa44b7881678c285120f285b7360a995d9d79746371b87d25ee262",
-      "size": 5110072,
-      "raw": 49176576
+      "hash": "b88cc0c10b",
+      "sha256": "c1b432efcc5ff2e7ef1cba8af7ce2755b92901f9a90371d76e355779c15caecc",
+      "size": 5132589,
+      "raw": 49369088
     },
     "extras": {
       "path": "data/ppp_lecture_extras.json.br",
@@ -27,9 +27,9 @@
       "lang": "en",
       "path": "packs/prem-en-0000.pack",
       "enc": "br",
-      "hash": "b356a4f4da",
-      "sha256": "936807e1086b56d6bad1726dd16727d2bd9ea303253ebb378524581ea08479da",
-      "size": 15699088,
+      "hash": "c4c063749b",
+      "sha256": "240248ed9d5433623fe6d39c676eb6c8334a3e24187caf00c8192e12291b0445",
+      "size": 15712864,
       "count": 1054
     },
     {
@@ -38,9 +38,9 @@
       "lang": "en",
       "path": "packs/prem-en-0001.pack",
       "enc": "br",
-      "hash": "6098dbb747",
-      "sha256": "0d21f527ceae28dfc99ffb8fbbc2e987c4f0012639618fc10d5d73d51084157d",
-      "size": 8748022,
+      "hash": "3b6e120cc5",
+      "sha256": "9f8a647068476561cf3225bf982eb769d84d048aed11de99f934c38c00dcee37",
+      "size": 8748175,
       "count": 606
     },
     {
@@ -49,9 +49,9 @@
       "lang": "en",
       "path": "packs/prem-en-0002.pack",
       "enc": "br",
-      "hash": "b54ded2cb2",
-      "sha256": "d40aea91ac4bb439d1372f3dd82fb94b86e1eab1db0dbf0f90fbcf5cca9c8f41",
-      "size": 10006694,
+      "hash": "7ccbafe6b8",
+      "sha256": "bb6eeac00f7326dbb1c9196d3fee90472594eec81e2e2d57ce2e34252dfb525c",
+      "size": 10016438,
       "count": 639
     },
     {
@@ -60,9 +60,9 @@
       "lang": "en",
       "path": "packs/prem-en-0003.pack",
       "enc": "br",
-      "hash": "83ae57d0ac",
-      "sha256": "18928a5d55bb3eb52e45c61ebd299b0829ccd0e7e28924f89fbfeb3fed3fd20d",
-      "size": 8603343,
+      "hash": "beffc1464f",
+      "sha256": "834923ef2237b29ccc819c020e13e1c11c06c35b0f16a79d12614fe68e1122ae",
+      "size": 8629312,
       "count": 476
     },
     {
@@ -71,9 +71,9 @@
       "lang": "en",
       "path": "packs/prem-en-0004.pack",
       "enc": "br",
-      "hash": "a9b7379a2f",
-      "sha256": "e5820aa129e3f4554c9e3d965fe8e49ede4fb2a2236d5d37cb99c5da5f054472",
-      "size": 10802927,
+      "hash": "4c752a5ddf",
+      "sha256": "3abf3033eea7010415f8517a03bf9d42d5876fc6f5bb482d487e39b2965c7dbd",
+      "size": 10804800,
       "count": 818
     },
     {
@@ -82,9 +82,9 @@
       "lang": "en",
       "path": "packs/prem-en-0005.pack",
       "enc": "br",
-      "hash": "9cfc41dd14",
-      "sha256": "c7b98a8a8cb3606f649f5d9a502b03a655debe1a9cd87a6524c56a640e3cfb7e",
-      "size": 6604638,
+      "hash": "08a2c82028",
+      "sha256": "5848bc1a350e7591f96af3ce87ea26d5f7b4097663df6c4e7fa718f0374a51b7",
+      "size": 6605069,
       "count": 519
     },
     {
@@ -93,9 +93,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0000.pack",
       "enc": "br",
-      "hash": "85d353ea73",
-      "sha256": "22adf5e28e018024996342102b571589a38fed27022e1cf5e6980a3356b2277a",
-      "size": 17383468,
+      "hash": "c9a2efac4c",
+      "sha256": "8ca607dfd6a55ead69c9c0b5dd7ada2547a621414ee974eaa9aa5f542eab35d3",
+      "size": 17394366,
       "count": 1045
     },
     {
@@ -104,9 +104,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0001.pack",
       "enc": "br",
-      "hash": "efde4b48c6",
-      "sha256": "023237b1e4fcba0174e790d552ffca87136d9bd6767761f03e2fb6839c99dad6",
-      "size": 10367726,
+      "hash": "441d83b051",
+      "sha256": "2a15d2351b84061b61143e7d36590e4e9cad68fc6685a0012221e08273435780",
+      "size": 10369008,
       "count": 651
     },
     {
@@ -115,9 +115,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0002.pack",
       "enc": "br",
-      "hash": "d33fdb6d49",
-      "sha256": "ded92104c2cdcb02dfebbf442ad7b3b040f6da5233bb81c79516e251d028ca67",
-      "size": 14454133,
+      "hash": "9d8f65da64",
+      "sha256": "c112d7b04ffaa9a1cdb945628a6b895bfd70a69bb011d6ab1ba7b66f95e82e5b",
+      "size": 14457654,
       "count": 837
     },
     {
@@ -126,9 +126,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0003.pack",
       "enc": "br",
-      "hash": "54fe0549b5",
-      "sha256": "38c2d69b3f512b22ef41516fa1ec4f7bfa78139e9e3ff5ac5c98b388ab059589",
-      "size": 9867943,
+      "hash": "ac2788ccc9",
+      "sha256": "a638206819a9a951d91fc9e2a6aed9d314d2eccd4980b7db857efd407047bd8b",
+      "size": 9891452,
       "count": 495
     },
     {
@@ -137,9 +137,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0004.pack",
       "enc": "br",
-      "hash": "3cb461cf58",
-      "sha256": "25ef3a9b2e837c9de1409f6f950efad316c0470ec5017ab9c3381c4a2d417147",
-      "size": 14263475,
+      "hash": "9a01e287dc",
+      "sha256": "2418990cddbd93ee3581b91f66d4166c99ad97abc025f55f5982d1e5fe1632ad",
+      "size": 14283592,
       "count": 932
     },
     {
@@ -148,9 +148,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0005.pack",
       "enc": "br",
-      "hash": "27c86b40fb",
-      "sha256": "370ef34dd1e92c58df322d624238dd9ebf4edbb5e57273a974a29901a44493e3",
-      "size": 7303579,
+      "hash": "3da935ab91",
+      "sha256": "ae4fbe8a1522d2a93641aa7942ba63551c968f016d157c70e540e10dc9ae17dd",
+      "size": 7304432,
       "count": 521
     },
     {
@@ -159,9 +159,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0000.pack",
       "enc": "br",
-      "hash": "fbbd9a4f60",
-      "sha256": "5122917dc71c332ab562d8cb04cba52d529a332bf93b0990bafbcd98d6b65a6f",
-      "size": 19813728,
+      "hash": "af51e82f8b",
+      "sha256": "cda79bbff7b290c423799025c1e84065bd3de3c0d9f4481b404dbfdd46dcfa15",
+      "size": 19824676,
       "count": 1045
     },
     {
@@ -170,9 +170,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0001.pack",
       "enc": "br",
-      "hash": "5bcc351d4f",
-      "sha256": "143fb8e8cfa2a06b797e97164862ecb817fb6c39dd39c8f00f5f4b3af8ad697f",
-      "size": 11805939,
+      "hash": "f3ea5093a9",
+      "sha256": "666883f0dc90d62cff8445d76a068fd55c0ef9fcbc5507de6404dd2f37e60e65",
+      "size": 11804075,
       "count": 650
     },
     {
@@ -181,9 +181,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0002.pack",
       "enc": "br",
-      "hash": "e226f954ed",
-      "sha256": "4d2b24e75abae3861189766f5797ccff4fe6a872c908bf4ddf37286ddde546bc",
-      "size": 16374708,
+      "hash": "990f7a97fe",
+      "sha256": "a6e373b03a207c9aa9782261460fdab758856a3f3f6e23e65d2ab0f92be2088d",
+      "size": 16376544,
       "count": 837
     },
     {
@@ -192,9 +192,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0003.pack",
       "enc": "br",
-      "hash": "082bb677db",
-      "sha256": "0b515ef68facc1e19568ebf6ca0d7f082545876ade2d22b3f1270039b979bb69",
-      "size": 11245834,
+      "hash": "e714aff12e",
+      "sha256": "6f8851a65921fd6426aa0cfcd8fd33fffeea13a429ad7c482c688fec08b678f3",
+      "size": 11271740,
       "count": 495
     },
     {
@@ -203,9 +203,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0004.pack",
       "enc": "br",
-      "hash": "de2627f716",
-      "sha256": "a7bd6ea41af4a2e9e7eb1163814198f02ab6d02fc8a29d9b5dc9de9b3955fdf8",
-      "size": 16192479,
+      "hash": "b2cc319424",
+      "sha256": "3a4ee4c350e53ecbcb8bdff130fc84a151940ad73906b4ccbb5698b2b9175291",
+      "size": 16204308,
       "count": 934
     },
     {
@@ -214,9 +214,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0005.pack",
       "enc": "br",
-      "hash": "7860f1364d",
-      "sha256": "aa3f13c6853f3fa165bdadf055332dab56b5a87014f09bddaffa99882d9e985e",
-      "size": 8372519,
+      "hash": "396b6c0910",
+      "sha256": "237fcc2413a912f714e0a014032ae07a0eedd6eb208031f9b0cc762a418f2ed1",
+      "size": 8373100,
       "count": 521
     },
     {
@@ -452,7 +452,7 @@
     }
   ],
   "totals": {
-    "bytes": 259736405,
+    "bytes": 259920284,
     "files": 16481
   },
   "sentenceShards": [
@@ -460,8 +460,8 @@
       "id": "ppp_sentences_shard_000",
       "path": "data/shards/ppp_sentences_shard_000.db.br",
       "enc": "br",
-      "sha256": "444b836223da32bd7e372812e7f4c58a8707f45077207d75fd3cfc1149e43064",
-      "size": 4842191,
+      "sha256": "a6e534d3715902c31ac1a275697afecd81012aaf7abb0fb5a544332a8afaca89",
+      "size": 4847640,
       "nrLo": 1,
       "nrHi": 398
     },
@@ -469,8 +469,8 @@
       "id": "ppp_sentences_shard_001",
       "path": "data/shards/ppp_sentences_shard_001.db.br",
       "enc": "br",
-      "sha256": "6e460384c8de2d7f8c12b7a5184a3734d22893c7fb7e321c1ac32f400cf630cc",
-      "size": 5687951,
+      "sha256": "5a7c50b54b72fec5c271950ef505b663a36de9da514635fda911dbe0ce362418",
+      "size": 5692187,
       "nrLo": 399,
       "nrHi": 739
     },
@@ -478,8 +478,8 @@
       "id": "ppp_sentences_shard_002",
       "path": "data/shards/ppp_sentences_shard_002.db.br",
       "enc": "br",
-      "sha256": "682420ecf2fe33ca749db9c4dc7a7477ccc8d9bb27739fc55fdc684a1ae2b2aa",
-      "size": 5913802,
+      "sha256": "8d4f091a23ce98ac4ebf5596de6f90e59989434be4a560338f02b5f605c43ed1",
+      "size": 5915608,
       "nrLo": 740,
       "nrHi": 1099
     },
@@ -487,8 +487,8 @@
       "id": "ppp_sentences_shard_003",
       "path": "data/shards/ppp_sentences_shard_003.db.br",
       "enc": "br",
-      "sha256": "9fa6c43351e2b387f55ba5e89e5cee0d9de08830b0f03bf57f6a02afe1be2522",
-      "size": 5382241,
+      "sha256": "8417bbac43354fc5663526a9d4de7addbe943b5adb696a0c02f24b2bf4d0e7c7",
+      "size": 5379081,
       "nrLo": 1100,
       "nrHi": 1585
     },
@@ -496,8 +496,8 @@
       "id": "ppp_sentences_shard_004",
       "path": "data/shards/ppp_sentences_shard_004.db.br",
       "enc": "br",
-      "sha256": "ca45cf048a23e8d7c4876fd2a90f27c83b2a94e52ae942f7f12b9a47c540e8f1",
-      "size": 4982464,
+      "sha256": "41b43f3480b42273cd2e094ff0b9b00aa486ecc04f050407828c24992c2083d2",
+      "size": 4983017,
       "nrLo": 1586,
       "nrHi": 2193
     },
@@ -514,8 +514,8 @@
       "id": "ppp_sentences_shard_006",
       "path": "data/shards/ppp_sentences_shard_006.db.br",
       "enc": "br",
-      "sha256": "da75cd62a5ac69c806ebca3415eefa20a71f6150cb72bdad21a624a46fc1b378",
-      "size": 4928290,
+      "sha256": "b45051d76f78782b9312ac452bbe4fb44712c11539935fe9ef60853cf0c423a0",
+      "size": 4935841,
       "nrLo": 2693,
       "nrHi": 3251
     },
@@ -523,8 +523,8 @@
       "id": "ppp_sentences_shard_007",
       "path": "data/shards/ppp_sentences_shard_007.db.br",
       "enc": "br",
-      "sha256": "76055b080ff38d5feac25aafc3fa0bcc1a35245467524aefa36b562f6b2699da",
-      "size": 5109657,
+      "sha256": "8b76828ba6f91a40a074bb0d8825a4e52dc7b918adf70e1cc580a532ec6e1181",
+      "size": 5114624,
       "nrLo": 3254,
       "nrHi": 3712
     },
@@ -532,8 +532,8 @@
       "id": "ppp_sentences_shard_008",
       "path": "data/shards/ppp_sentences_shard_008.db.br",
       "enc": "br",
-      "sha256": "9d4f3ee2bc681d74a92e26246530a5156bbaea125ffa418ac8018140107579a3",
-      "size": 6099992,
+      "sha256": "08ef7d04e98ed93c9a460c131692944c01275830b844178a776dadb30db15936",
+      "size": 6095084,
       "nrLo": 3713,
       "nrHi": 4249
     },
@@ -541,8 +541,8 @@
       "id": "ppp_sentences_shard_009",
       "path": "data/shards/ppp_sentences_shard_009.db.br",
       "enc": "br",
-      "sha256": "ab3ae786f237b3d571a2d92c9fa407e12eadbb5b8c8d8d2a6ab3f59975cdaa82",
-      "size": 4992160,
+      "sha256": "53fad6eac2f047088e649728d1bac451d551e98ddf861a4b442e0e2ff49f1fbc",
+      "size": 4993707,
       "nrLo": 4250,
       "nrHi": 4777
     },
@@ -550,8 +550,8 @@
       "id": "ppp_sentences_shard_010",
       "path": "data/shards/ppp_sentences_shard_010.db.br",
       "enc": "br",
-      "sha256": "fc1396c71cd1d79b005ed42df7d4be8c086088f5da97373b8e42e744011629d9",
-      "size": 3991614,
+      "sha256": "44c8b45bbcc586355f1fe9c0c6a75660a1eca8b12e62b8d6dd112b8238b188a6",
+      "size": 3985974,
       "nrLo": 4779,
       "nrHi": 5273
     },
@@ -559,8 +559,8 @@
       "id": "ppp_sentences_shard_011",
       "path": "data/shards/ppp_sentences_shard_011.db.br",
       "enc": "br",
-      "sha256": "7c92686b55932e634db67b2159ebf8c567aefac0757f913f4c398b4661365f1a",
-      "size": 4398203,
+      "sha256": "94d339e04c7c56d17061b370c4e86a66ce257fd77c498de995881ef42af51432",
+      "size": 4395318,
       "nrLo": 5275,
       "nrHi": 5764
     },
@@ -568,8 +568,8 @@
       "id": "ppp_sentences_shard_012",
       "path": "data/shards/ppp_sentences_shard_012.db.br",
       "enc": "br",
-      "sha256": "2508d324ec6c25cc35ea5cab0a11167f3bacdcd493c8c921dae7f7281f1ca429",
-      "size": 3833496,
+      "sha256": "54367df521f2da6ed47ea82858ee1cafa2609f5a00ae687885f472d415608bda",
+      "size": 3827150,
       "nrLo": 5772,
       "nrHi": 6069
     },
@@ -577,8 +577,8 @@
       "id": "ppp_sentences_shard_013",
       "path": "data/shards/ppp_sentences_shard_013.db.br",
       "enc": "br",
-      "sha256": "9b3eb3c37a1843094f319abaac411de44dc598ad919eae3dd54c8dc2df611b57",
-      "size": 4445946,
+      "sha256": "b3f510011324c114e0235ff3a9b817ce38d0ad88d74e19ab56063538699c4125",
+      "size": 4444029,
       "nrLo": 6075,
       "nrHi": 6366
     },
@@ -586,8 +586,8 @@
       "id": "ppp_sentences_shard_014",
       "path": "data/shards/ppp_sentences_shard_014.db.br",
       "enc": "br",
-      "sha256": "ebdc0eedbf49e84e7ac4ed080f3f2e26848ad2fdd47fdaef8c8e0b9a987497b2",
-      "size": 5013861,
+      "sha256": "e8f0a5895c01e34e691abe8cb3f22ebbb27c491a2737ec1920ddd3141cfca9ba",
+      "size": 5015259,
       "nrLo": 6367,
       "nrHi": 6726
     },
@@ -595,8 +595,8 @@
       "id": "ppp_sentences_shard_015",
       "path": "data/shards/ppp_sentences_shard_015.db.br",
       "enc": "br",
-      "sha256": "c55a3238918f0076f86e2b5f99676e9dda632dfd444e9e869740f6c7e2a582a2",
-      "size": 4610797,
+      "sha256": "0daa9988ed9b5985ee3bc54e3503d0f45ff1b284e79621c6a50df7b8a8c13573",
+      "size": 4607662,
       "nrLo": 6728,
       "nrHi": 7157
     },
@@ -604,8 +604,8 @@
       "id": "ppp_sentences_shard_016",
       "path": "data/shards/ppp_sentences_shard_016.db.br",
       "enc": "br",
-      "sha256": "66dab4a7bfd8a66b807edcdc449e5b9d83bbf9b900e62b037dcabd3c6fe09554",
-      "size": 3793349,
+      "sha256": "16b38884d4559804e29e2e2683e385b78158dfffb61611b9158086905d546710",
+      "size": 3797731,
       "nrLo": 7158,
       "nrHi": 7538
     },
@@ -613,8 +613,8 @@
       "id": "ppp_sentences_shard_017",
       "path": "data/shards/ppp_sentences_shard_017.db.br",
       "enc": "br",
-      "sha256": "0b411a0f2066bd2b4cd8abe0c911de1038d5052a32e6bf58aad4c5fbde4387a8",
-      "size": 5805617,
+      "sha256": "24afff45dfaf18061f2bdfd27b71390f081feef99bd2a78522c76bea77f6c960",
+      "size": 5804776,
       "nrLo": 7539,
       "nrHi": 7898
     },
@@ -622,8 +622,8 @@
       "id": "ppp_sentences_shard_018",
       "path": "data/shards/ppp_sentences_shard_018.db.br",
       "enc": "br",
-      "sha256": "ee787df3ba719430b5396d573e8e9c39320930900fa9fdfe0d2ecb1c69bcd6ca",
-      "size": 6084781,
+      "sha256": "8a7301baaf60b70590d32b1486598b940cdf32f319bde16b2ed06433ab6ca634",
+      "size": 6084572,
       "nrLo": 7899,
       "nrHi": 8600
     },
@@ -649,8 +649,8 @@
       "id": "ppp_sentences_shard_021",
       "path": "data/shards/ppp_sentences_shard_021.db.br",
       "enc": "br",
-      "sha256": "abca145ae4b3067d320a6b550b181c5fbe94a4690af342db959d2db17e1eb211",
-      "size": 7419124,
+      "sha256": "c411eeb2cbe7034e2d25464d5db9eb61e696ba29e8561ff3a0a3ff615d0aeb70",
+      "size": 7415713,
       "nrLo": 9679,
       "nrHi": 10347
     },
@@ -658,8 +658,8 @@
       "id": "ppp_sentences_shard_022",
       "path": "data/shards/ppp_sentences_shard_022.db.br",
       "enc": "br",
-      "sha256": "f260826c9c665330e78c5f54ec4e428df38cf39d5fae89c43d9ad7801375b17b",
-      "size": 6296728,
+      "sha256": "83ba487c327fa98e07a54f5a49484372a42573d8e60b04d5d5e12f2acdae8e6e",
+      "size": 6296153,
       "nrLo": 10348,
       "nrHi": 10833
     },
