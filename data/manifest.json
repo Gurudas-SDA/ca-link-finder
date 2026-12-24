@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-23T11:49:40.722652+00:00",
+  "generated": "2026-12-24T00:06:54.025678+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "b88cc0c10b",
-      "sha256": "c1b432efcc5ff2e7ef1cba8af7ce2755b92901f9a90371d76e355779c15caecc",
-      "size": 5132589,
-      "raw": 49369088
+      "hash": "51e8276a0b",
+      "sha256": "8db566e88ac9c72b1b0afa66d41b7d4f62fe14cf09a101b5ea308e1c27048045",
+      "size": 5150032,
+      "raw": 49549312
     },
     "extras": {
       "path": "data/ppp_lecture_extras.json.br",
@@ -27,9 +27,9 @@
       "lang": "en",
       "path": "packs/prem-en-0000.pack",
       "enc": "br",
-      "hash": "c4c063749b",
-      "sha256": "240248ed9d5433623fe6d39c676eb6c8334a3e24187caf00c8192e12291b0445",
-      "size": 15712864,
+      "hash": "a911c8cbd1",
+      "sha256": "46fb7a42cc9c27e4fd0186cc1415d84360dd910ea8ab683ba945d9050ae6ecb7",
+      "size": 15721446,
       "count": 1054
     },
     {
@@ -38,9 +38,9 @@
       "lang": "en",
       "path": "packs/prem-en-0001.pack",
       "enc": "br",
-      "hash": "3b6e120cc5",
-      "sha256": "9f8a647068476561cf3225bf982eb769d84d048aed11de99f934c38c00dcee37",
-      "size": 8748175,
+      "hash": "7ca1464749",
+      "sha256": "4f454852ad7cc99c3c53cd0b028838c07f97474a88031ea397264b04577cd747",
+      "size": 8751275,
       "count": 606
     },
     {
@@ -49,9 +49,9 @@
       "lang": "en",
       "path": "packs/prem-en-0002.pack",
       "enc": "br",
-      "hash": "7ccbafe6b8",
-      "sha256": "bb6eeac00f7326dbb1c9196d3fee90472594eec81e2e2d57ce2e34252dfb525c",
-      "size": 10016438,
+      "hash": "7704b75763",
+      "sha256": "0ac297b20f5f8ddb7e009655b061986ac96c6dd0ac99e706cd844f97e300381a",
+      "size": 10026609,
       "count": 639
     },
     {
@@ -60,9 +60,9 @@
       "lang": "en",
       "path": "packs/prem-en-0003.pack",
       "enc": "br",
-      "hash": "beffc1464f",
-      "sha256": "834923ef2237b29ccc819c020e13e1c11c06c35b0f16a79d12614fe68e1122ae",
-      "size": 8629312,
+      "hash": "22f990e193",
+      "sha256": "11686e8a8162936088e7a266353960e1039131fb2fde86d0772fd890380c53a4",
+      "size": 8642202,
       "count": 476
     },
     {
@@ -71,9 +71,9 @@
       "lang": "en",
       "path": "packs/prem-en-0004.pack",
       "enc": "br",
-      "hash": "4c752a5ddf",
-      "sha256": "3abf3033eea7010415f8517a03bf9d42d5876fc6f5bb482d487e39b2965c7dbd",
-      "size": 10804800,
+      "hash": "0d34924656",
+      "sha256": "6cd2f9df34bef8097fea3c1666e1ce2768dd694b67e0c1f3be21ecae28c120b3",
+      "size": 10809828,
       "count": 818
     },
     {
@@ -82,9 +82,9 @@
       "lang": "en",
       "path": "packs/prem-en-0005.pack",
       "enc": "br",
-      "hash": "08a2c82028",
-      "sha256": "5848bc1a350e7591f96af3ce87ea26d5f7b4097663df6c4e7fa718f0374a51b7",
-      "size": 6605069,
+      "hash": "4ce3e9ac50",
+      "sha256": "f046259d14d911490006355bf9f1a47c2778c3117b48f671d064d54d08396bcf",
+      "size": 6606571,
       "count": 519
     },
     {
@@ -93,9 +93,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0000.pack",
       "enc": "br",
-      "hash": "c9a2efac4c",
-      "sha256": "8ca607dfd6a55ead69c9c0b5dd7ada2547a621414ee974eaa9aa5f542eab35d3",
-      "size": 17394366,
+      "hash": "8f4b530bb9",
+      "sha256": "363211bc08b02a5cf64ffb96a06643a36da804fc9fc5d15cd0f659c57929b770",
+      "size": 17399602,
       "count": 1045
     },
     {
@@ -104,9 +104,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0001.pack",
       "enc": "br",
-      "hash": "441d83b051",
-      "sha256": "2a15d2351b84061b61143e7d36590e4e9cad68fc6685a0012221e08273435780",
-      "size": 10369008,
+      "hash": "b0e198c13d",
+      "sha256": "dff71700095d8c40e2096a6bef370b39e897d6e88f1bb92a90af58f3dba40997",
+      "size": 10371005,
       "count": 651
     },
     {
@@ -115,9 +115,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0002.pack",
       "enc": "br",
-      "hash": "9d8f65da64",
-      "sha256": "c112d7b04ffaa9a1cdb945628a6b895bfd70a69bb011d6ab1ba7b66f95e82e5b",
-      "size": 14457654,
+      "hash": "340f190f38",
+      "sha256": "ee4a125f5e46bcdf0d6207160801ae03a6958f449b4b5e440fe2fcc958f64b3f",
+      "size": 14458044,
       "count": 837
     },
     {
@@ -126,9 +126,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0003.pack",
       "enc": "br",
-      "hash": "ac2788ccc9",
-      "sha256": "a638206819a9a951d91fc9e2a6aed9d314d2eccd4980b7db857efd407047bd8b",
-      "size": 9891452,
+      "hash": "c8b3f00c7a",
+      "sha256": "c2f76cd5faf65d0a3008b44c9c5ae6f21e4a8203d90d700db2156458c64d0a39",
+      "size": 9891992,
       "count": 495
     },
     {
@@ -137,9 +137,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0004.pack",
       "enc": "br",
-      "hash": "9a01e287dc",
-      "sha256": "2418990cddbd93ee3581b91f66d4166c99ad97abc025f55f5982d1e5fe1632ad",
-      "size": 14283592,
+      "hash": "803611e017",
+      "sha256": "d4a8d823856b3e0d417a4904025c267b12c13c14e8c9f2099ae79d7dad34aeea",
+      "size": 14286488,
       "count": 932
     },
     {
@@ -148,9 +148,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0005.pack",
       "enc": "br",
-      "hash": "3da935ab91",
-      "sha256": "ae4fbe8a1522d2a93641aa7942ba63551c968f016d157c70e540e10dc9ae17dd",
-      "size": 7304432,
+      "hash": "5cc0102f80",
+      "sha256": "e16298aef1684845b317117fd5cc380ab470184b52e31a89462464d93d6bf007",
+      "size": 7304901,
       "count": 521
     },
     {
@@ -159,9 +159,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0000.pack",
       "enc": "br",
-      "hash": "af51e82f8b",
-      "sha256": "cda79bbff7b290c423799025c1e84065bd3de3c0d9f4481b404dbfdd46dcfa15",
-      "size": 19824676,
+      "hash": "9f8804650f",
+      "sha256": "b1103c5e66a2e23c45c6f6496216b944666a1def9267ec1f2837bafd2dafc5e1",
+      "size": 19826488,
       "count": 1045
     },
     {
@@ -170,9 +170,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0001.pack",
       "enc": "br",
-      "hash": "f3ea5093a9",
-      "sha256": "666883f0dc90d62cff8445d76a068fd55c0ef9fcbc5507de6404dd2f37e60e65",
-      "size": 11804075,
+      "hash": "6c54998a5e",
+      "sha256": "342faa821592843502a42a8351f6e00a7fb073e1846136cf91828e2528aaaca2",
+      "size": 11804995,
       "count": 650
     },
     {
@@ -181,9 +181,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0002.pack",
       "enc": "br",
-      "hash": "990f7a97fe",
-      "sha256": "a6e373b03a207c9aa9782261460fdab758856a3f3f6e23e65d2ab0f92be2088d",
-      "size": 16376544,
+      "hash": "1d61d4f753",
+      "sha256": "bd52987429852cae456819489b2b4c2f68c6a367e24ead65e7f182e8cccb16f7",
+      "size": 16376786,
       "count": 837
     },
     {
@@ -192,9 +192,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0003.pack",
       "enc": "br",
-      "hash": "e714aff12e",
-      "sha256": "6f8851a65921fd6426aa0cfcd8fd33fffeea13a429ad7c482c688fec08b678f3",
-      "size": 11271740,
+      "hash": "0f1125567e",
+      "sha256": "316ba6bdab6eec11ba89ff1bc5d255252f7878e6409bcf7e0c0805dd92ad4b8e",
+      "size": 11269805,
       "count": 495
     },
     {
@@ -203,9 +203,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0004.pack",
       "enc": "br",
-      "hash": "b2cc319424",
-      "sha256": "3a4ee4c350e53ecbcb8bdff130fc84a151940ad73906b4ccbb5698b2b9175291",
-      "size": 16204308,
+      "hash": "816900a3a6",
+      "sha256": "457a560135b309278442e5c06fbfeada88b0dc6fd566cf0b0caec0dfb2845d37",
+      "size": 16206942,
       "count": 934
     },
     {
@@ -214,9 +214,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0005.pack",
       "enc": "br",
-      "hash": "396b6c0910",
-      "sha256": "237fcc2413a912f714e0a014032ae07a0eedd6eb208031f9b0cc762a418f2ed1",
-      "size": 8373100,
+      "hash": "09c428bbb1",
+      "sha256": "6f495420f797dc9f7371f5981c4a1783748708329b58fa7516d7a8c6de63d180",
+      "size": 8373295,
       "count": 521
     },
     {
@@ -452,7 +452,7 @@
     }
   ],
   "totals": {
-    "bytes": 259920284,
+    "bytes": 259994396,
     "files": 16481
   },
   "sentenceShards": [
