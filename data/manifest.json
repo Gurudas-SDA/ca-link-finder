@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-24T23:26:03.165520+00:00",
+  "generated": "2026-12-25T11:30:27.339872+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "0c556c573d",
-      "sha256": "066853a238c5f9f93b767cb81a904e2f14be84300c590f91f1c1f88900040e5c",
-      "size": 5437070,
-      "raw": 53305344
+      "hash": "1ce5251139",
+      "sha256": "9c91860c54ddae12bc0130e106fd667e5e42d987ad81fcf505108f98345131d8",
+      "size": 5420431,
+      "raw": 53145600
     },
     "extras": {
       "path": "data/ppp_lecture_extras.json.br",
       "enc": "br",
-      "hash": "d948360469",
-      "sha256": "9d1008461a19e355042f344b3bc44d2a2f60106499bf534d14581a3198639380",
-      "size": 6355462,
-      "raw": 36288750
+      "hash": "364ef7b2c5",
+      "sha256": "d558067f6bbf9353099afed3ff49143ce416daa081c17d28ca650cebd55695be",
+      "size": 6326360,
+      "raw": 36259093
     }
   },
   "packs": [
@@ -27,9 +27,9 @@
       "lang": "en",
       "path": "packs/prem-en-0000.pack",
       "enc": "br",
-      "hash": "170724eef0",
-      "sha256": "4d99a38255a427a7a0664a0ab53722f6942e8f27016bbeaa1ee65e533bcfd5df",
-      "size": 15862619,
+      "hash": "a47322ed8f",
+      "sha256": "bae6b8a07b3575b3a1f15bdb0a95e34754a722dd94b21d58613b1c13283ea150",
+      "size": 15862632,
       "count": 1054
     },
     {
@@ -49,9 +49,9 @@
       "lang": "en",
       "path": "packs/prem-en-0002.pack",
       "enc": "br",
-      "hash": "401778265e",
-      "sha256": "d890a78524323ee36ef1cad82d5771e801128afeffcbf888c22fefd16a832d57",
-      "size": 10155856,
+      "hash": "7ebf9d7947",
+      "sha256": "a9bb2927f189ff57bc016348876214ab1bd8d00c940aec62b3009fd7616cd6b0",
+      "size": 10155913,
       "count": 639
     },
     {
@@ -93,9 +93,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0000.pack",
       "enc": "br",
-      "hash": "cda7d0642b",
-      "sha256": "38d52852f119f79d911b2b8cef7c7e59cf4826f3e2371879b31ddeaaba5278d5",
-      "size": 17530998,
+      "hash": "0f22e00e1a",
+      "sha256": "4df840f5041d3ef908823fdaafc6f9fd9e023975805262d2071ccbbe79e43ac2",
+      "size": 17530979,
       "count": 1045
     },
     {
@@ -115,9 +115,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0002.pack",
       "enc": "br",
-      "hash": "ed24c74ada",
-      "sha256": "1d4b20020a42e69ac39e667dd6c2949f5aed6338461b871e2dc853068a4958b8",
-      "size": 14590230,
+      "hash": "04b925dcb2",
+      "sha256": "bcaadc36236fb452d3e35284b72f454b59c1b138349ef107a663e3d544802b66",
+      "size": 14590271,
       "count": 837
     },
     {
@@ -159,9 +159,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0000.pack",
       "enc": "br",
-      "hash": "53a131279b",
-      "sha256": "84f3efbe03af66778f0b58394230ac59a5519bbc6ed05fe18a3f4b6060c09f6e",
-      "size": 19943224,
+      "hash": "996ad850bc",
+      "sha256": "e728a13601ac0081f9959e4335947aa4a3a7ff05e5561e8a8809ef1cf5fbed1a",
+      "size": 19943172,
       "count": 1045
     },
     {
@@ -181,9 +181,9 @@
       "lang": "ru",
       "path": "packs/prem-ru-0002.pack",
       "enc": "br",
-      "hash": "d67a8944de",
-      "sha256": "3e0c489b7b9d426e4ed649b608cd37c0cd77b075716aaa5ad6fd340ea49b948b",
-      "size": 16500459,
+      "hash": "b8212518ec",
+      "sha256": "8371eb560a6de6b0a4a0b60d4883bededcfd22ea53f0378de87770875d31076b",
+      "size": 16500500,
       "count": 837
     },
     {
@@ -452,7 +452,7 @@
     }
   ],
   "totals": {
-    "bytes": 262076006,
+    "bytes": 262030346,
     "files": 16481
   },
   "sentenceShards": [
@@ -478,8 +478,8 @@
       "id": "ppp_sentences_shard_002",
       "path": "data/shards/ppp_sentences_shard_002.db.br",
       "enc": "br",
-      "sha256": "59161e2f5e5cdce1dd94d34fd01ef3631bf69734b3b0f58321b8aa46236085c1",
-      "size": 5930308,
+      "sha256": "797c78359b30740e6ae5ba4658ae6dc4d86695f2fee2dbd8eda89badaf68cdd7",
+      "size": 5926277,
       "nrLo": 740,
       "nrHi": 1099
     },
@@ -541,8 +541,8 @@
       "id": "ppp_sentences_shard_009",
       "path": "data/shards/ppp_sentences_shard_009.db.br",
       "enc": "br",
-      "sha256": "0f7d1734758f543559b99595d091168423116b3989a1da796a8efcec5fd003d0",
-      "size": 5008654,
+      "sha256": "dca16abb149a78fefcb83c9f8e675cca277c43d4e8077bd325d155f39c36d221",
+      "size": 5009110,
       "nrLo": 4250,
       "nrHi": 4777
     },
