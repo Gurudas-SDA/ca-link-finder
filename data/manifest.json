@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-25T11:30:27.339872+00:00",
+  "generated": "2026-12-25T23:31:07.610237+00:00",
   "encoding": "br",
   "core": {
     "meta": {
       "path": "data/ppp_meta.db.br",
       "enc": "br",
-      "hash": "1ce5251139",
-      "sha256": "9c91860c54ddae12bc0130e106fd667e5e42d987ad81fcf505108f98345131d8",
-      "size": 5420431,
+      "hash": "3e1ce3268f",
+      "sha256": "b2087b90b7ef3be1ccd39d85472255f81b34c2673f88f12905cc1caa5a94e89f",
+      "size": 5419782,
       "raw": 53145600
     },
     "extras": {
@@ -137,9 +137,9 @@
       "lang": "lv",
       "path": "packs/prem-lv-0004.pack",
       "enc": "br",
-      "hash": "54679b854f",
-      "sha256": "84d7bb95fba1331c5f204da7d8c4aabb5b76cd1feb63d756f53900dde97d46f2",
-      "size": 14353980,
+      "hash": "0a2b608117",
+      "sha256": "16a34d6466486118a23644514d54fe651bd9745a84e95f2e875a991204619b69",
+      "size": 14354486,
       "count": 932
     },
     {
@@ -452,7 +452,7 @@
     }
   ],
   "totals": {
-    "bytes": 262030346,
+    "bytes": 262030203,
     "files": 16481
   },
   "sentenceShards": [
